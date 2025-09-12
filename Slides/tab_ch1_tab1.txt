@@ -1,0 +1,24 @@
+\multicolumn{6}{l}{Relatively rich countries:} \\
+United States & \$62,589 & \$130,107 & 0.48 & 2.0 & 35 \\
+France & 43,755 & 103,284 & 0.42 & 2.3 & 30 \\
+Japan & 39,704 & 71,980 & 0.55 & 3.4 & 21 \\
+&&&&& \\
+\multicolumn{6}{l}{Middle income countries:} \\
+Turkey & 26,948 & 80,044 & 0.34 & 2.8 & 25 \\
+Chile & 23,253 & 54,405 & 0.43 & 2.5 & 28 \\
+Mexico & 18,737 & 43,465 & 0.43 & 1.7 & 40 \\
+&&&&& \\
+\multicolumn{6}{l}{Relatively poor countries:} \\
+China & 14,129 & 25,360 & 0.56 & 4.5 & 16 \\
+India & 6,711 & 18,429 & 0.36 & 3.0 & 24 \\
+Malawi & 1,161 & 2,721 & 0.43 & 0.4 & 160 \\
+&&&&& \\
+\multicolumn{6}{l}{Growth miracles:} \\
+Singapore & 82,336 & 127,117 & 0.65 & 5.8 & 12 \\
+Taiwan & 46,761 & 95,946 & 0.49 & 4.9 & 15 \\
+South Korea & 42,219 & 80,702 & 0.52 & 6.0 & 12 \\
+&&&&& \\
+\multicolumn{6}{l}{Growth disasters:} \\
+Madagascar & 1,539 & 2,977 & 0.52 & -0.1 & -918 \\
+Niger & 1,211 & 3,182 & 0.38 & -0.9 & -80 \\
+Venezuela & 251 & 612 & 0.41 & -5.8 & -12 \\
